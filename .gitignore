@@ -1,0 +1,14 @@
+# 模型權重
+*.gguf
+*.safetensors
+*.bin
+*.pt
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 環境變數
+.env
